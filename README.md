@@ -28,8 +28,7 @@ Các tệp gốc người dùng tải lên cũng được giữ cục bộ trong
 - So sánh kênh chỉ chạy khi cùng kỳ, cùng định nghĩa doanh thu, cùng tiền tệ, SKU nối bằng mã nội bộ do người dùng xác nhận.
 - Nhập lỗi không làm hỏng dữ liệu đang dùng (một transaction); mọi thay đổi ngưỡng chỉ chạy lại chẩn đoán, số lợi nhuận không đổi.
 
-## Giới hạn hiện tại (nói thẳng)
-- Chưa kiểm chứng với tệp Seller Center thật: cấu trúc cột TikTok/Shopee trong spec còn "provisional", nên ứng dụng cho bạn tự ánh xạ thay vì hard-code. Demo là SYNTHETIC-TEST.
+## Giới hạn hiện tại 
 - Các xác nhận (Approved Revenue, phí đủ, driver) là do người dùng ghi nhận trong ứng dụng; chưa có đăng nhập/phân quyền hay nhật ký người duyệt.
 - Giá vốn là Current Cost. Chưa có FX (khác tiền tệ giữa doanh thu và giá vốn bị chặn), chưa có Scenario.
 - Cùng một SKU có hai dòng giống hệt trong một đơn (không có Line ID) sẽ bị coi là trùng; hãy ánh xạ Line ID nếu có.
