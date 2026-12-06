@@ -1,0 +1,11 @@
+﻿platform,shop,sku,name,status,currency,revenue,quantity,scoped_profit,partial_contribution,margin,calculation_version,findings,limitations
+SHOPEE,demo-sp,SP-101,Áo thun basic cotton,CALCULABLE,VND,5890000,38,2414900,,0.41,p0-1,,
+SHOPEE,demo-sp,SP-102,Quần jeans ống suông,CALCULABLE,VND,6930000,21,1518300,,0.2190909090909090909090909091,p0-1,,
+SHOPEE,demo-sp,SP-103,Vớ cotton (set 3),CALCULABLE,VND,2156000,44,799920,,0.3710204081632653061224489796,p0-1,,
+TIKTOK,demo-tt,TT-001,Áo thun basic cotton,CALCULABLE,VND,6900000,46,3199000,,0.4636231884057971014492753623,p0-1,,Có return chưa xác nhận nhập kho/bán lại; không đảo COGS.
+TIKTOK,demo-tt,TT-002,Quần jeans ống suông,CALCULABLE,VND,8960000,28,2156000,,0.240625,p0-1,,
+TIKTOK,demo-tt,TT-003,Túi tote canvas,CALCULABLE,VND,2420000,22,-411400,,-0.17,p0-1,R01,
+TIKTOK,demo-tt,TT-004,Mũ lưỡi trai,INCOMPLETE,VND,1080000,12,,,,p0-1,,Thiếu: unit_cost
+TIKTOK,demo-tt,TT-005,Vớ cotton (set 3),CALCULABLE,VND,2700000,60,1416000,,0.5244444444444444444444444444,p0-1,,
+TIKTOK,demo-tt,TT-006,multi,INCOMPLETE,VND,1680000,4,,451000,,p0-1,,1 khoản chi phí/sự kiện ở cấp Order/Package chưa quy thuộc (UNALLOCATED).
+TIKTOK,demo-tt,TT-007,multi,INCOMPLETE,VND,900000,5,,317000,,p0-1,,1 khoản chi phí/sự kiện ở cấp Order/Package chưa quy thuộc (UNALLOCATED).
